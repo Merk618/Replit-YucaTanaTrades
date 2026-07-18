@@ -1,0 +1,8 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "ECqu_zkJcJmmCFkun-_w9"
+uri = "file://exports/yucatana-kimi-version-export.zip"
+type = "unspecified"
+title = "YucaTanaTrades export (556 KB, 342 files)"

@@ -1,0 +1,4 @@
+- [Market data trust rules](market-data-trust.md) — honest source labeling for YucaTanaTrades quotes; never fake "LIVE"/"Connected", AI is never a data source.
+- [Session gate pattern](session-gate.md) — localStorage `meridian_session` gates all app routes; /login is always public.
+- [Mobile layout conventions](mobile-layout-conventions.md) — pb-24 bottom-nav clearance rule and the Framer Motion Variants/ease typing gotcha.
+- [Card spotlight effect](spotlight-effect.md) — `.spotlight` and `.scan-effect` both use `::after`; never combine them on one element.
